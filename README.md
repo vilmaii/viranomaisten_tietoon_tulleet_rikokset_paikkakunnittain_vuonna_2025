@@ -1,0 +1,2 @@
+# viranomaisten_tietoon_tulleet_rikokset_paikkakunnittain_vuonna_2025
+PowerBI-kurssin lopputehtävä, jossa tarkastelin vuoden 2025 rikostilastoja paikkakunnittain.
